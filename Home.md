@@ -14,9 +14,6 @@
 * ### 네이버 로그인 API 연동
   네이버 로그인 API를 통하여 네이버 아이디로 로그인 가능
 
-## Code
-### read me 참조
-
 ## Interface Requirements
 ### Software Interface
 * Operating System: Windows, MacOS, Linux 등 웹 브라우저를 실행할 수 있는 모든 OS 
@@ -31,4 +28,7 @@
 * typescript: v4.3.5 
 * nestjs/mongoose:v9.0.1
 * Web Browser: Chrome에서 가장 user-friendly한 서비스를 이용할 수 있음
+
+## Code
+### read me 참조
 ***
